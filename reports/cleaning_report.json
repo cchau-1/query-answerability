@@ -1,0 +1,42 @@
+{
+  "source_url": "https://msmarco.z22.web.core.windows.net/msmarco/dev_v2.1.json.gz",
+  "source_sha256": "5b3c9c20d1808ee199a930941b0d96f79e397e9234f77a1496890b138df7cb3c",
+  "scope": "All labeled rows in official Q&A development source; NOT full official training corpus",
+  "seed": 42,
+  "counts": {
+    "input_rows": 101093,
+    "missing_or_invalid_answers": 58,
+    "consistent_duplicate_rows_removed": 2,
+    "duplicate_id_rows_removed": 0
+  },
+  "retained_rows": 101033,
+  "splits": {
+    "train": {
+      "rows": 80825,
+      "labels": {
+        "0": 36365,
+        "1": 44460
+      }
+    },
+    "validation": {
+      "rows": 10104,
+      "labels": {
+        "0": 4546,
+        "1": 5558
+      }
+    },
+    "test": {
+      "rows": 10104,
+      "labels": {
+        "0": 4546,
+        "1": 5558
+      }
+    }
+  },
+  "query_overlap_between_splits": 0,
+  "output_sha256": {
+    "test.csv": "7951799127831558835282d567248f0ca7f63794709fbc21405e88254c1423c3",
+    "train.csv": "58bacd652fe474abfef43fdbf0a52f2a43113d79a5c1614bc7cbb40b12b5b6c3",
+    "validation.csv": "93e967820de75c6c3ce3a0584065dd8f10e83c8eccd1414fe6f0e0f620edc557"
+  }
+}
