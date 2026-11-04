@@ -1,0 +1,12 @@
+{
+    "encoder": "sentence-transformers/all-mpnet-base-v2",
+    "embedding_dimension": 768,
+    "classifier": "LogisticRegression",
+    "regularization_C": 0.01,
+    "penalty": "l2",
+    "decision_threshold": 0.45,
+    "random_seed": 42,
+    "training_samples": 80825,
+    "validation_samples": 10104,
+    "test_samples": 10104
+}
