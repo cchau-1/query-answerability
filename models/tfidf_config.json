@@ -1,0 +1,23 @@
+{
+    "vectorizer": "TfidfVectorizer",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "vocabulary_size": 253682,
+    "classifier": "LogisticRegression",
+    "regularization_C": 0.01,
+    "penalty": "l2",
+    "decision_threshold": 0.45,
+    "random_seed": 42,
+    "training_samples": 80825,
+    "validation_samples": 10104,
+    "test_samples": 10104,
+    "scikit_learn_version": "1.7.2",
+    "split_sha256": {
+        "test.csv": "7951799127831558835282d567248f0ca7f63794709fbc21405e88254c1423c3",
+        "train.csv": "58bacd652fe474abfef43fdbf0a52f2a43113d79a5c1614bc7cbb40b12b5b6c3",
+        "validation.csv": "93e967820de75c6c3ce3a0584065dd8f10e83c8eccd1414fe6f0e0f620edc557"
+    }
+}
