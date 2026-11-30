@@ -1,0 +1,13 @@
+{
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "input_dim": 768,
+    "hidden_dim1": 128,
+    "hidden_dim2": 64,
+    "dropout": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 64,
+    "best_epoch": 5,
+    "threshold": 0.35,
+    "random_seed": 42
+}
